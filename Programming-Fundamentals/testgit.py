@@ -13,9 +13,11 @@ while True:
     except ValueError:
       print("Please enter valid age (no decimals): ")
       continue
-    pets.append((user_pet, age))
+    else:
+      break
+  pets.append((user_pet, age))
     
-    print("Here are your list", pets)
+  print("Here are your list", pets)
   add = input("Do you need to add more pets (yes/no)?: ")
   if add == "yes":
     continue
