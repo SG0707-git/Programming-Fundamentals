@@ -24,3 +24,4 @@ while True:
   else:
     print("Okay, bye!")
     break 
+#the codes works properly and i tested it on the idle. Mariam
